@@ -1,0 +1,10 @@
+# Olha Essa Promo — site público (MVP)
+#
+# Site institucional estático. Sem JS, sem analytics, sem formulários, sem segredos.
+# Atualizar o sitemap quando existirem páginas de ofertas.
+
+User-agent: *
+Allow: /
+
+# Página de erro não deve ser indexada.
+Disallow: /404.html
